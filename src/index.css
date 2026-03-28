@@ -1,0 +1,36 @@
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --accent: #aa3bff;
+
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-size: 18px;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+body {
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: var(--text-h);
+  margin: 0;
+}
+
+a {
+  font-family: inherit;
+}
+
+#root {
+  max-width: 1126px;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}

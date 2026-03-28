@@ -1,0 +1,96 @@
+/* Card Container */
+.cards-container {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  justify-items: center;
+  margin-top: 20px;
+}
+
+/* Individual Card */
+.post-card {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  padding: 25px 20px;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--text-h);
+  margin-bottom: 10px;
+}
+
+.read-link {
+  color: var(--accent);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Post Detail */
+.post-detail-card {
+  background-color: var(--bg);
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 800px;
+  margin: 20px auto;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.post-detail-card h1 {
+  color: var(--text-h);
+  margin-bottom: 10px;
+}
+
+.author {
+  font-style: italic;
+  margin-bottom: 20px;
+  color: var(--text);
+}
+
+.post-content {
+  line-height: 1.6;
+  color: var(--text);
+  margin-bottom: 20px;
+}
+
+.back-link {
+  color: var(--accent);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  max-width: 1000px;
+  margin: 20px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.navbar h1 {
+  color: var(--text-h);
+}
+
+.home-link {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: bold;
+}
